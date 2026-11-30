@@ -1,0 +1,19 @@
+# Pets Complain: One Line, One Laugh
+
+Entry for the make.fun competition
+[Pets Complain: One Line, One Laugh](https://make.fun/c/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1).
+
+`main.py` writes a single line, in a cat's voice, complaining about its
+human, to `/output/entry.txt`:
+
+> He stares at a glowing rectangle all day, then calls me aloof.
+
+Run it with:
+
+```sh
+python3 main.py
+```
+
+The program self-checks the competition gate before writing: UTF-8 text,
+1–140 characters, not only whitespace, exactly one line — then re-reads the
+written file to verify it matches.
